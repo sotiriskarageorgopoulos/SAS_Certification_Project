@@ -770,6 +770,7 @@ run;
 
 proc freq data=project.is_prod_bask_sup;
 	tables Supplier_Name;
+	weight Quantity;
 run;
 
 ods graphics / reset width=6.4in height=4.8in imagemap;
